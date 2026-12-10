@@ -1,16 +1,15 @@
-<!-- ========================================================= -->
-<!--                    VAISHNAVI'S GITHUB                    -->
-<!--                  PREMIUM PROFILE README                  -->
-<!-- ========================================================= -->
+<!-- ===================================================== -->
+<!--                 VAISHNAVI'S GITHUB PROFILE             -->
+<!-- ===================================================== -->
 
-<!-- 🌸 RESPONSIVE LIGHT / DARK BANNER -->
+<!-- HEADER BANNER -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" alt="GitHub Profile Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20my%20GitHub&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" alt="GitHub Banner"/>
 </picture>
 
-<!-- 🌸 INTRODUCTION -->
+<!-- INTRODUCTION -->
 <div align="center">
 
 # Hey there, I'm Vaishnavi 👋
@@ -31,7 +30,7 @@
 
 ---
 
-<!-- 🌸 ABOUT ME -->
+<!-- ABOUT ME -->
 <h2 align="center">🌷 About Me</h2>
 
 <table>
@@ -49,17 +48,11 @@
 - 🎯 Aspiring to become a skilled Software Engineer.
 - ✨ Believe in building, experimenting and learning every day.
 
-<br/>
-
-**My Philosophy:**
-
-> Dream big, write code, break things, learn, and build something amazing!
-
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/[USERNAME]/[USERNAME]/main/assets/coding-girl.gif" width="100%" alt="Coding Girl Animation"/>
+<img src="https://raw.githubusercontent.com/vaishnavigiri1210/vaishnavigiri1210/main/assets/coding-girl.gif" width="220" alt="Coding Girl Animation"/>
 
 </td>
 </tr>
@@ -67,7 +60,7 @@
 
 ---
 
-<!-- 🌸 TECH STACK -->
+<!-- TECH STACK -->
 <h2 align="center">💻 Tech Stack & Tools</h2>
 
 <div align="center">
@@ -96,32 +89,28 @@
 
 ---
 
-<!-- 🌸 GITHUB STATISTICS -->
+<!-- GITHUB STATISTICS -->
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
 
-<!-- GitHub Stats -->
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vaishnavigiri1210&show_icons=true&theme=omni&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&rank_icon=github" alt="GitHub Stats"/>
 
-<!-- Top Languages -->
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishnavigiri1210&layout=compact&theme=omni&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
 
 <br/><br/>
 
-<!-- GitHub Streak -->
 <img width="75%" src="https://streak-stats.demolab.com?user=vaishnavigiri1210&theme=omni&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&background=0D1117" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<!-- Activity Graph -->
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vaishnavigiri1210&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" alt="Contribution Activity Graph"/>
 
 </div>
 
 ---
 
-<!-- 🌸 CONTRIBUTION SNAKE -->
+<!-- CONTRIBUTION SNAKE -->
 <h2 align="center">🐍 Contribution Snake</h2>
 
 <div align="center">
@@ -133,10 +122,10 @@
 <!--
 GITHUB ACTION SETUP:
 
-Create this file:
+Create:
 .github/workflows/snake.yml
 
-Add the following workflow:
+Paste:
 
 name: Generate Contribution Snake
 
@@ -169,64 +158,55 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-After adding the workflow:
-1. Open your repository's Actions tab.
-2. Enable GitHub Actions if required.
-3. Run Generate Contribution Snake manually.
-4. Check the output branch.
-5. Your snake animation will appear in this README.
+After adding:
+1. Open the Actions tab.
+2. Run Generate Contribution Snake.
+3. Check the output branch.
+4. Your contribution snake will appear here.
 -->
 
 ---
 
-<!-- 🌸 FEATURED PROJECTS -->
+<!-- FEATURED PROJECTS -->
 <h2 align="center">🚀 Featured Projects</h2>
 
 <div align="center">
 
 <a href="https://github.com/vaishnavigiri1210/Vehicle-Rental-System">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vaishnavigiri1210&repo=Vehicle-Rental-System&theme=omni&hide_border=true&bg_color=0D1117&title_color=EF93C4"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vaishnavigiri1210&repo=Vehicle-Rental-System&theme=omni&hide_border=true&bg_color=0D1117&title_color=EF93C4" alt="Vehicle Rental System"/>
 </a>
 
 <a href="https://github.com/vaishnavigiri1210/Data-Structures-Hub">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vaishnavigiri1210&repo=Data-Structures-Hub&theme=omni&hide_border=true&bg_color=0D1117&title_color=EF93C4"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vaishnavigiri1210&repo=Data-Structures-Hub&theme=omni&hide_border=true&bg_color=0D1117&title_color=EF93C4" alt="Data Structures Hub"/>
 </a>
 
 <a href="https://github.com/vaishnavigiri1210/Case-Investigation-System">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vaishnavigiri1210&repo=Case-Investigation-System&theme=omni&hide_border=true&bg_color=0D1117&title_color=EF93C4"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vaishnavigiri1210&repo=Case-Investigation-System&theme=omni&hide_border=true&bg_color=0D1117&title_color=EF93C4" alt="Case Investigation System"/>
 </a>
 
 </div>
 
 ---
 
-<!-- 🌸 CONNECT WITH ME -->
+<!-- CONNECT WITH ME -->
 <h2 align="center">💌 Let's Connect!</h2>
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/[LINKEDIN-USERNAME]/">
+<a href="https://www.linkedin.com/in/vaishnavigiri1210/">
   <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://x.com/[X-USERNAME]">
-  <img src="https://img.shields.io/badge/X-F8BBD0?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+<a href="https://www.instagram.com/vaishnavigiri1210/">
+  <img src="https://img.shields.io/badge/Instagram-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
-<a href="https://www.instagram.com/[INSTAGRAM-USERNAME]/">
-  <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+<a href="https://www.youtube.com/@vaishnavigiri1210">
+  <img src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
 
-<a href="https://www.tiktok.com/@[TIKTOK-USERNAME]">
-  <img src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-</a>
-
-<a href="https://www.youtube.com/@[YOUTUBE-USERNAME]">
-  <img src="https://img.shields.io/badge/YouTube-F8BBD0?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-
-<a href="mailto:[YOUR-EMAIL]">
-  <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<a href="mailto:vaishnavigiri1210@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
@@ -237,7 +217,7 @@ After adding the workflow:
 
 ---
 
-<!-- 🌸 FOOTER -->
+<!-- FOOTER -->
 <div align="center">
 
 ### ✨ Thanks for Visiting! ✨
