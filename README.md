@@ -1,5 +1,6 @@
+
 <!-- ===================================================== -->
-<!--                 VAISHNAVI'S GITHUB PROFILE             -->
+<!--              VAISHNAVI'S GITHUB PROFILE               -->
 <!-- ===================================================== -->
 
 <!-- HEADER BANNER -->
@@ -67,23 +68,23 @@
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,python,java,c,js,ts&theme=light" />
+<img src="https://skillicons.dev/icons?i=cpp,python,java,c,js,ts&theme=light"/>
 
 ### Web Development
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,tailwind&theme=light" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,tailwind&theme=light"/>
 
 ### AI / ML & Data Science
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=light" />
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&theme=light"/>
 
 ### Databases & Backend
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,sqlite,fastapi&theme=light" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,sqlite,fastapi&theme=light"/>
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,render,docker,postman,linux&theme=light" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,render,docker,postman,linux&theme=light"/>
 
 </div>
 
@@ -115,55 +116,9 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vaishnavigiri1210/vaishnavigiri1210/output/github-contribution-grid-snake-pink.svg" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/vaishnavigiri1210/vaishnavigiri1210/output/github-contribution-grid-snake-pink.svg" width="100%" alt="Pink GitHub Contribution Snake"/>
 
 </div>
-
-<!--
-GITHUB ACTION SETUP:
-
-Create:
-.github/workflows/snake.yml
-
-Paste:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-pink.svg?palette=github-light
-
-      - name: Deploy to Output Branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-After adding:
-1. Open the Actions tab.
-2. Run Generate Contribution Snake.
-3. Check the output branch.
-4. Your contribution snake will appear here.
--->
 
 ---
 
